@@ -1,0 +1,65 @@
+{
+  "name": "logix-ops-triage",
+  "versions": [
+    {
+      "version": 1,
+      "digest": "sha256:417e8368e80dc27a",
+      "bundle_path": "release/bundles/v1.yaml",
+      "model": "logix-mini",
+      "commit_message": "v1 baseline production",
+      "created_at": "2026-12-12T11:40:12+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 2,
+      "digest": "sha256:6e8fced92dc84253",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "Làm rõ P1/P2/P3, điều kiện escalate và ví dụ phân loại để sửa lỗi ưu tiên của v1",
+      "created_at": "2026-12-12T11:42:04+00:00",
+      "langfuse_version": null
+    },
+    {
+      "version": 3,
+      "digest": "sha256:ee763d7c11fdc711",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Tăng độ sáng tạo cho phần summary gửi khách",
+      "created_at": "2026-12-12T11:42:05+00:00",
+      "langfuse_version": null
+    }
+  ],
+  "labels": {
+    "production": 2
+  },
+  "label_history": [
+    {
+      "label": "production",
+      "from": null,
+      "to": 1,
+      "at": "2026-12-12T11:40:12+00:00",
+      "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T11:42:04+00:00",
+      "reason": "gate PASS: rel-8beaaafe1c"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T11:42:05+00:00",
+      "reason": "Diễn tập phát hành khẩn cấp theo INC-D26-001 để đo ảnh hưởng của hotfix; rollback ngay sau đánh giá (INC-D26-001)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T11:42:05+00:00",
+      "reason": "rollback: Hotfix làm giảm chất lượng phân loại; khôi phục bundle v2 đã qua gate (INC-D26-001)"
+    }
+  ]
+}
