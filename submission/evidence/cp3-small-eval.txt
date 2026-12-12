@@ -1,0 +1,8 @@
+$ python src/run.py eval --bundle release/bundles/v1.yaml --limit 10 --out submission/reports/v1-small.json
+[trace] Chưa có key Langfuse trong .env -> chạy không gửi trace.
+v1.yaml [sha256:417e8368e80dc27a] dataset ds-bf793ea22c
+  n=10 (chấm 10, coverage 100.0%) | score 60.0% [cat 90.0%, pri 30.0%, esc 60.0%] | json_valid 100.0% | tool_err 0.0% | p95 1088 ms | cost/item $0.000065
+  report: submission/reports/v1-small.json
+  (không gửi trace lên Langfuse)
+
+Exit code: 0

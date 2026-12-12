@@ -1,0 +1,2 @@
+Thời gian chạy CLI rollback (bao gồm khởi động Python): 0.097260 giây.
+Đo trên registry cục bộ, không kết nối Langfuse.

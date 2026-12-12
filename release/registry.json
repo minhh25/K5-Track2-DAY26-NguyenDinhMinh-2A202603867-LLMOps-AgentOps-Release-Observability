@@ -60,6 +60,34 @@
       "to": 2,
       "at": "2026-12-12T11:42:05+00:00",
       "reason": "rollback: Hotfix làm giảm chất lượng phân loại; khôi phục bundle v2 đã qua gate (INC-D26-001)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 1,
+      "at": "2026-12-12T12:33:15+00:00",
+      "reason": "rollback: Khôi phục baseline v1 trong lab để tái hiện quy trình phát hành với tracing sau khi cấu hình Langfuse (LAB-D26-TRACE)"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T12:33:26+00:00",
+      "reason": "gate PASS: rel-89cb9e644f"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T12:33:37+00:00",
+      "reason": "Diễn tập phát hành khẩn cấp hotfix để quan sát regression trên Langfuse và rollback ngay (INC-D26-002)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T12:33:40+00:00",
+      "reason": "rollback: Hotfix làm JSON hợp lệ giảm còn 80% và score còn 48,33%; khôi phục v2 đã qua gate (INC-D26-002)"
     }
   ]
 }

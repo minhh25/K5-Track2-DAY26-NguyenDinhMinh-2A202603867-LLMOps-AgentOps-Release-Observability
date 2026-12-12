@@ -1,0 +1,2 @@
+Đã chạy lại 28 report eval: metric và từng ticket đều khớp.
+Đã kiểm tra 11 dòng audit; gate khớp report; production là v2.

@@ -1,0 +1,19 @@
+$ .venv/bin/pytest -q -s tests/test_adk_offline.py
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] FACT_ONE: traces. FACT_TWO: scores.
+[writer] Langfuse provides traces and scores.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋
+Scored trace_id: edc9feec2ae4c13deb3f1968ea4d97cd
+.
+1 passed in 1.02s

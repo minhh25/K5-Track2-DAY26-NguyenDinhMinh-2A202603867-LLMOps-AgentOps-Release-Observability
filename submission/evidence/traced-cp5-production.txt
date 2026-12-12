@@ -1,0 +1,6 @@
+$ python src/run.py eval --label production --out submission/reports/traced-production-hotfix.json
+v3-hotfix.yaml [sha256:ee763d7c11fdc711] dataset ds-bf793ea22c
+  n=20 (chấm 20, coverage 100.0%) | score 48.3% [cat 60.0%, pri 35.0%, esc 50.0%] | json_valid 80.0% | tool_err 0.0% | p95 1127 ms | cost/item $0.000080
+  report: submission/reports/traced-production-hotfix.json
+
+Exit code: 0

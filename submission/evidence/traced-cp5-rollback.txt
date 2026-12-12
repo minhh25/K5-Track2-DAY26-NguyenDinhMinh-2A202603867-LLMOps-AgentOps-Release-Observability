@@ -1,0 +1,4 @@
+$ python src/run.py rollback --to-version 2 --reason 'Hotfix làm JSON hợp lệ giảm còn 80% và score còn 48,33%; khôi phục v2 đã qua gate' --ticket INC-D26-002
+Đã rollback: production -> v2 (release rel-7f5e7871ca)
+
+Exit code: 0

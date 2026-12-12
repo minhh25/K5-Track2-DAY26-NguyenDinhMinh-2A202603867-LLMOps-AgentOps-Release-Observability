@@ -1,0 +1,4 @@
+$ python src/run.py rollback --to-version 2 --reason Hotfix làm giảm chất lượng phân loại; khôi phục bundle v2 đã qua gate --ticket INC-D26-001
+Đã rollback: production -> v2 (release rel-1749753568)
+
+Exit code: 0

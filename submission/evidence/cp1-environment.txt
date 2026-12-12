@@ -1,0 +1,2 @@
+Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, GOOGLE_API_KEY -> điền vào /Users/minh25/Documents/AI Thuc chien Vin/LAB AI Track 2/K5-Track2-DAY26-NguyenDinhMinh-2A202603867-LLMOps-AgentOps-Release-Observability/.env
+Exit code: 1

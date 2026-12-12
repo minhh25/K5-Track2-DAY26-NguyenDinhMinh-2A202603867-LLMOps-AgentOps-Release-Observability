@@ -1,0 +1,4 @@
+$ python src/run.py rollback --to-version 1 --reason 'Khôi phục baseline v1 trong lab để tái hiện quy trình phát hành với tracing sau khi cấu hình Langfuse' --ticket LAB-D26-TRACE
+Đã rollback: production -> v1 (release rel-5e267c4bb6)
+
+Exit code: 0

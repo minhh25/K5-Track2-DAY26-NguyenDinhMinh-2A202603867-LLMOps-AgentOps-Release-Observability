@@ -1,0 +1,6 @@
+$ python src/run.py gate --baseline submission/reports/traced-v1.json --candidate submission/reports/traced-v1-small.json --out submission/reports/traced-gate-small.json
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate: n=10 < 15
+
+Exit code: 2

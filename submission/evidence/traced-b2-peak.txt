@@ -1,0 +1,6 @@
+$ python src/run.py eval --label production --dataset peak --out submission/reports/traced-production-v2-peak.json
+v2.yaml [sha256:6e8fced92dc84253] dataset ds-7011325c3a
+  n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 85.0%, pri 85.0%, esc 95.0%] | json_valid 95.0% | tool_err 0.0% | p95 1118 ms | cost/item $0.000080
+  report: submission/reports/traced-production-v2-peak.json
+
+Exit code: 0

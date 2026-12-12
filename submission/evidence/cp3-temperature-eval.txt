@@ -1,0 +1,8 @@
+$ python src/run.py eval --bundle scratch/v1-temp.yaml --out submission/reports/v1-temperature.json
+[trace] Chưa có key Langfuse trong .env -> chạy không gửi trace.
+v1-temp.yaml [sha256:1d133cb06a51e266] dataset ds-bf793ea22c
+  n=20 (chấm 20, coverage 100.0%) | score 55.0% [cat 75.0%, pri 40.0%, esc 50.0%] | json_valid 95.0% | tool_err 0.0% | p95 1084 ms | cost/item $0.000064
+  report: submission/reports/v1-temperature.json
+  (không gửi trace lên Langfuse)
+
+Exit code: 0

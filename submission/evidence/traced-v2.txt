@@ -1,0 +1,5 @@
+v2.yaml [sha256:6e8fced92dc84253] dataset ds-bf793ea22c
+  n=20 (chấm 20, coverage 100.0%) | score 85.0% [cat 90.0%, pri 85.0%, esc 80.0%] | json_valid 95.0% | tool_err 0.0% | p95 1127 ms | cost/item $0.000080
+  report: submission/reports/traced-v2.json
+
+Exit code: 0
